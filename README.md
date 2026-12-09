@@ -25,7 +25,11 @@ src/
     About.tsx           блок «О салоне»
     Footer.tsx          подвал сайта
     Filter.tsx          фильтр по кузову и сортировка по цене
-  App.tsx               сборка страницы
+  pages/
+    HomePage.tsx        главная: фильтр, каталог, «О салоне»
+    HoursPage.tsx       страница «Время работы» (/hours)
+  data/hours.ts         график работы
+  App.tsx               выбор страницы по адресу
 public/cars/*.svg       изображения автомобилей
 worker/index.ts         Cloudflare Worker (отдаёт статику)
 wrangler.jsonc          настройки Cloudflare
