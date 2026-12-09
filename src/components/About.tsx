@@ -5,7 +5,7 @@ function About() {
       <h2 className="section__title">О салоне</h2>
       <p>
         Мы продаём автомобили Toyota: от компактной Corolla до легендарного
-        Land Cruiser. Это учебный проект, поэтому цены и описания условные.
+        Land Cruiser. Это учебный проект, поэтому описания условные.
       </p>
       <ul className="about__list">
         <li>5 моделей в каталоге</li>

@@ -4,7 +4,7 @@ export interface Car {
   id: number;          // уникальный номер (нужен React для списка — свойство key)
   brand: string;       // марка, например "Toyota"
   model: string;       // модель, например "Corolla"
-  price: number;       // цена в долларах США (число, форматируем при выводе)
+  price: number;       // цена «от», в тенге (число, форматируем при выводе)
   color: string;       // название цвета для людей
   colorHex: string;    // код цвета для кружка-образца
   image: string;       // путь к картинке из папки public

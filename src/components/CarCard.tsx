@@ -6,12 +6,11 @@ interface CarCardProps {
   car: Car;
 }
 
-// Форматируем число в цену: 22000 -> "22 000 $"
-const priceFormatter = new Intl.NumberFormat("ru-RU", {
-  style: "currency",
-  currency: "USD",
-  maximumFractionDigits: 0,
-});
+// Форматируем число в цену: 14500000 -> "от 14 500 000 тг"
+function formatPrice(price: number): string {
+  // toLocaleString("ru-RU") ставит пробелы между разрядами
+  return `от ${price.toLocaleString("ru-RU")} тг`;
+}
 
 // Карточка ОДНОГО автомобиля.
 function CarCard({ car }: CarCardProps) {
@@ -32,7 +31,7 @@ function CarCard({ car }: CarCardProps) {
           {car.brand} {car.model}
         </h3>
 
-        <p className="car-card__price">{priceFormatter.format(car.price)}</p>
+        <p className="car-card__price">{formatPrice(car.price)}</p>
 
         <p className="car-card__color">
           {/* Кружок с цветом машины */}
