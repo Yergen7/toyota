@@ -16,20 +16,20 @@
 
 ```
 src/
-  types/car.ts          интерфейс Car
-  data/cars.ts          массив из 5 автомобилей
+  types.ts              интерфейс Car и типы фильтра
+  data/
+    cars.ts             массив из 5 автомобилей
+    hours.ts            график работы
   components/
-    Header.tsx          шапка
+    Header.tsx          шапка и меню
+    HomePage.tsx        главная: фильтр и каталог
+    HoursPage.tsx       страница «Время работы» (/hours)
+    Filter.tsx          фильтр по кузову и сортировка по цене
     CarList.tsx         список карточек (map)
     CarCard.tsx         одна карточка
     About.tsx           блок «О салоне» (показывается внутри Footer)
     Footer.tsx          подвал сайта: «О салоне» и копирайт
-    Filter.tsx          фильтр по кузову и сортировка по цене
-  pages/
-    HomePage.tsx        главная: фильтр и каталог
-    HoursPage.tsx       страница «Время работы» (/hours)
-  data/hours.ts         график работы
-  App.tsx               выбор страницы по адресу
+  App.tsx               собирает страницу: Header, содержимое, Footer
 public/cars/*.svg       изображения автомобилей
 worker/index.ts         Cloudflare Worker (отдаёт статику)
 wrangler.jsonc          настройки Cloudflare

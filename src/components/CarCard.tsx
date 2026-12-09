@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Car } from "../types/car";
+import type { Car } from "../types";
 
 // Props — это «параметры» компонента. Родитель (CarList) передаёт сюда одну машину.
 interface CarCardProps {

@@ -1,4 +1,4 @@
-import type { Car } from "../types/car";
+import type { Car } from "../types";
 import CarCard from "./CarCard";
 
 // Теперь список получает машины от родителя (уже отфильтрованные и отсортированные).

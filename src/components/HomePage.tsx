@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { cars } from "../data/cars";
-import type { CategoryFilter, SortOrder } from "../types/car";
-import Filter from "../components/Filter";
-import CarList from "../components/CarList";
+import type { CategoryFilter, SortOrder } from "../types";
+import Filter from "./Filter";
+import CarList from "./CarList";
 
 // Главная страница: фильтр и каталог автомобилей.
 function HomePage() {

@@ -1,4 +1,4 @@
-import type { Car } from "../types/car";
+import type { Car } from "../types";
 
 // Массив из 5 автомобилей. Разметку карточек мы НЕ копируем вручную —
 // компонент CarList пройдёт по этому массиву через map().

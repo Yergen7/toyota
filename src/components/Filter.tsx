@@ -1,4 +1,4 @@
-import type { CategoryFilter, SortOrder } from "../types/car";
+import type { CategoryFilter, SortOrder } from "../types";
 
 // Кнопки типов кузова. "all" — показать все машины.
 const categoryButtons: { value: CategoryFilter; label: string }[] = [

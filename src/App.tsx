@@ -1,11 +1,12 @@
 import "./App.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import HomePage from "./pages/HomePage";
-import HoursPage from "./pages/HoursPage";
+import HomePage from "./components/HomePage";
+import HoursPage from "./components/HoursPage";
 
-// Главный компонент: по адресу в браузере выбирает, какую страницу показать.
-// Роутер-библиотеку не подключаем — для двух страниц хватает адреса и ссылок <a>.
+// App только собирает страницу из готовых компонентов: шапка, содержимое, подвал.
+// Данные и состояние живут в самих компонентах, а не здесь.
+// Какую страницу показать, решаем по адресу — роутер-библиотеку не подключаем.
 function App() {
   // Адрес без лишнего слэша в конце: "/hours/" -> "/hours", "/" остаётся "/"
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
