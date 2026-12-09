@@ -3,9 +3,8 @@ import { cars } from "../data/cars";
 import type { CategoryFilter, SortOrder } from "../types/car";
 import Filter from "../components/Filter";
 import CarList from "../components/CarList";
-import About from "../components/About";
 
-// Главная страница: фильтр, каталог автомобилей и блок «О салоне».
+// Главная страница: фильтр и каталог автомобилей.
 function HomePage() {
   // Состояние фильтра: какой кузов выбран и как сортируем
   const [category, setCategory] = useState<CategoryFilter>("all");
@@ -31,7 +30,6 @@ function HomePage() {
         onSortChange={setSort}
       />
       <CarList cars={visibleCars} />
-      <About />
     </main>
   );
 }

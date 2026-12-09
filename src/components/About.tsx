@@ -1,9 +1,9 @@
-// Дополнительный компонент «О салоне» (требование №5 задания).
+// Блок «О салоне». Теперь он показывается внутри подвала (Footer).
 function About() {
   return (
-    <section className="section about" id="about">
-      <h2 className="section__title">О салоне</h2>
-      <p>
+    <section className="about" id="about">
+      <h2 className="about__title">О салоне</h2>
+      <p className="about__text">
         Мы продаём автомобили Toyota: от компактной Corolla до легендарного
         Land Cruiser. Это учебный проект, поэтому описания условные.
       </p>

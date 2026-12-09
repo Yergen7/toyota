@@ -22,11 +22,11 @@ src/
     Header.tsx          шапка
     CarList.tsx         список карточек (map)
     CarCard.tsx         одна карточка
-    About.tsx           блок «О салоне»
-    Footer.tsx          подвал сайта
+    About.tsx           блок «О салоне» (показывается внутри Footer)
+    Footer.tsx          подвал сайта: «О салоне» и копирайт
     Filter.tsx          фильтр по кузову и сортировка по цене
   pages/
-    HomePage.tsx        главная: фильтр, каталог, «О салоне»
+    HomePage.tsx        главная: фильтр и каталог
     HoursPage.tsx       страница «Время работы» (/hours)
   data/hours.ts         график работы
   App.tsx               выбор страницы по адресу
