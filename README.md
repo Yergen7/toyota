@@ -23,6 +23,7 @@ src/
     CarList.tsx         список карточек (map)
     CarCard.tsx         одна карточка
     About.tsx           блок «О салоне»
+    Footer.tsx          подвал сайта
   App.tsx               сборка страницы
 public/cars/*.svg       изображения автомобилей
 worker/index.ts         Cloudflare Worker (отдаёт статику)
