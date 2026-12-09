@@ -14,6 +14,7 @@ export interface Car {
   brand: string;       // марка, например "Toyota"
   model: string;       // модель, например "Corolla"
   category: CarCategory; // тип кузова: седан, кроссовер или внедорожник
+  isNew: boolean;      // true — новинка (показываем в разделе «Новинки»)
   price: number;       // цена «от», в тенге (число, форматируем при выводе)
   color: string;       // название цвета для людей
   colorHex: string;    // код цвета для кружка-образца

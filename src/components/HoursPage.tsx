@@ -1,4 +1,5 @@
 import { workDays } from "../data/hours";
+import Section from "./Section";
 
 // Номер сегодняшнего дня считаем один раз при загрузке страницы
 const today = new Date().getDay();
@@ -7,8 +8,7 @@ const today = new Date().getDay();
 function HoursPage() {
   return (
     <main className="container">
-      <section className="section">
-        <h2 className="section__title">Время работы</h2>
+      <Section title="Время работы">
         <p className="hours__lead">
           Ждём вас в автосалоне. Сегодняшний день выделен в таблице.
         </p>
@@ -29,7 +29,7 @@ function HoursPage() {
             ))}
           </tbody>
         </table>
-      </section>
+      </Section>
     </main>
   );
 }

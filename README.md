@@ -22,14 +22,16 @@ src/
     hours.ts            график работы
   components/
     Header.tsx          шапка и меню
-    HomePage.tsx        главная: фильтр и каталог
+    Section.tsx         раздел: заголовок title + содержимое children
+    AllCars.tsx         раздел «Все машины»: фильтр и список
     HoursPage.tsx       страница «Время работы» (/hours)
     Filter.tsx          фильтр по кузову и сортировка по цене
     CarList.tsx         список карточек (map)
     CarCard.tsx         одна карточка
     About.tsx           блок «О салоне» (показывается внутри Footer)
     Footer.tsx          подвал сайта: «О салоне» и копирайт
-  App.tsx               собирает страницу: Header, содержимое, Footer
+  App.tsx               собирает страницу: Header, три раздела (Новинки, Все машины,
+                        Дороже 20 млн), Footer
 public/cars/*.svg       изображения автомобилей
 worker/index.ts         Cloudflare Worker (отдаёт статику)
 wrangler.jsonc          настройки Cloudflare

@@ -4,8 +4,9 @@ import type { CategoryFilter, SortOrder } from "../types";
 import Filter from "./Filter";
 import CarList from "./CarList";
 
-// Главная страница: фильтр и каталог автомобилей.
-function HomePage() {
+// Содержимое раздела «Все машины»: фильтр и список с учётом фильтра.
+// Заголовок раздела рисует Section, который оборачивает этот компонент в App.
+function AllCars() {
   // Состояние фильтра: какой кузов выбран и как сортируем
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [sort, setSort] = useState<SortOrder>("default");
@@ -22,7 +23,7 @@ function HomePage() {
       : filteredCars;
 
   return (
-    <main className="container">
+    <>
       <Filter
         category={category}
         sort={sort}
@@ -30,8 +31,8 @@ function HomePage() {
         onSortChange={setSort}
       />
       <CarList cars={visibleCars} />
-    </main>
+    </>
   );
 }
 
-export default HomePage;
+export default AllCars;

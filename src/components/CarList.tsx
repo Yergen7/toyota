@@ -1,31 +1,27 @@
 import type { Car } from "../types";
 import CarCard from "./CarCard";
 
-// Теперь список получает машины от родителя (уже отфильтрованные и отсортированные).
+// Список получает машины от родителя (их уже отобрали и отсортировали).
+// Заголовок раздела рисует компонент Section, поэтому здесь только сами карточки.
 interface CarListProps {
   cars: Car[];
 }
 
-// Список автомобилей.
 // Вместо одинаковых кусков разметки используем map():
 // для каждой машины из массива создаём одну карточку.
 function CarList({ cars }: CarListProps) {
-  return (
-    <section className="section" id="catalog">
-      <h2 className="section__title">Наши автомобили</h2>
+  // Если машин нет — сообщаем об этом
+  if (cars.length === 0) {
+    return <p className="empty">Автомобили не найдены.</p>;
+  }
 
-      {/* Если фильтр ничего не нашёл — сообщаем об этом */}
-      {cars.length === 0 ? (
-        <p className="empty">Автомобили не найдены.</p>
-      ) : (
-        <div className="car-list">
-          {cars.map((car) => (
-            // key помогает React отличать элементы списка друг от друга
-            <CarCard key={car.id} car={car} />
-          ))}
-        </div>
-      )}
-    </section>
+  return (
+    <div className="car-list">
+      {cars.map((car) => (
+        // key помогает React отличать элементы списка друг от друга
+        <CarCard key={car.id} car={car} />
+      ))}
+    </div>
   );
 }
 
