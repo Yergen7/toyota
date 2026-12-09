@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="Toyota Camry">
+  <rect width="400" height="200" fill="#dde6ee"/>
+  <rect y="165" width="400" height="35" fill="#c5d0da"/>
+  <ellipse cx="200" cy="168" rx="165" ry="9" fill="#000" opacity=".15"/>
+  <path d="M40 142 L40 118 Q40 108 52 105 L110 98 L140 68 Q146 62 156 62 L254 62 Q264 62 272 70 L304 98 L350 104 Q362 106 362 118 L362 142 Z" fill="#1f2328" stroke="#00000033" stroke-width="2"/>
+  <path d="M152 72 L250 72 L282 98 L122 98 Z" fill="#cfe6f5" stroke="#00000033" stroke-width="1.5"/>
+  <circle cx="100" cy="142" r="26" fill="#222"/><circle cx="100" cy="142" r="12" fill="#c9ced3"/>
+  <circle cx="300" cy="142" r="26" fill="#222"/><circle cx="300" cy="142" r="12" fill="#c9ced3"/>
+</svg>

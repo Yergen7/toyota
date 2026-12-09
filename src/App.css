@@ -1,0 +1,150 @@
+/* Стили компонентов приложения. Сначала — для телефона, потом — для больших экранов. */
+
+/* Центрируем содержимое и ограничиваем ширину */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- Header ---------- */
+.header {
+  background: var(--color-accent);
+  color: #fff;
+  padding: 20px 0;
+}
+
+.header__logo {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.header__tagline {
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+
+/* ---------- Общие секции ---------- */
+.section {
+  padding: 24px 0;
+}
+
+.section__title {
+  margin: 0 0 16px;
+  font-size: 1.4rem;
+}
+
+/* ---------- Список карточек (CarList) ---------- */
+/* Сетка сама подстраивается: на телефоне 1 колонка, на планшете 2, на ПК 3 */
+.car-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ---------- Карточка (CarCard) ---------- */
+.car-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.car-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.car-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.car-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+}
+
+.car-card__title {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
+
+.car-card__price {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.car-card__color {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--color-muted);
+}
+
+.car-card__swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.car-card__description {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+}
+
+/* ---------- Кнопка ---------- */
+.button {
+  margin-top: auto;            /* прижимаем кнопку к низу карточки */
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: var(--color-accent-dark);
+}
+
+.button:focus-visible {
+  outline: 3px solid #1f6feb;
+  outline-offset: 2px;
+}
+
+/* ---------- About ---------- */
+.about__list {
+  padding-left: 20px;
+  color: var(--color-muted);
+}
+
+/* ---------- Большие экраны ---------- */
+@media (min-width: 768px) {
+  .header__inner {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .header__logo {
+    font-size: 2rem;
+  }
+
+  .section__title {
+    font-size: 1.8rem;
+  }
+}

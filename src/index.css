@@ -1,0 +1,26 @@
+/* Базовые (глобальные) стили для всей страницы */
+
+:root {
+  --color-accent: #eb0a1e;      /* фирменный красный */
+  --color-accent-dark: #b80817;
+  --color-text: #1f2328;
+  --color-muted: #5b6672;
+  --color-bg: #f3f5f8;
+  --color-card: #ffffff;
+  --radius: 12px;
+}
+
+/* Чтобы padding не увеличивал ширину блоков */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}

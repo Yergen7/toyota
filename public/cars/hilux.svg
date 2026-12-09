@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="Toyota Hilux">
+  <rect width="400" height="200" fill="#dde6ee"/>
+  <rect y="165" width="400" height="35" fill="#c5d0da"/>
+  <ellipse cx="200" cy="168" rx="165" ry="9" fill="#000" opacity=".15"/>
+  <path d="M30 142 L30 114 Q30 104 44 102 L96 98 L122 64 Q126 58 134 58 L218 58 Q226 58 230 66 L244 98 L366 98 L370 108 L370 142 Z" fill="#b8c0c8" stroke="#00000033" stroke-width="2"/>
+  <path d="M132 68 L216 68 L228 94 L112 94 Z" fill="#cfe6f5" stroke="#00000033" stroke-width="1.5"/>
+  <circle cx="95" cy="142" r="26" fill="#222"/><circle cx="95" cy="142" r="12" fill="#c9ced3"/>
+  <circle cx="315" cy="142" r="26" fill="#222"/><circle cx="315" cy="142" r="12" fill="#c9ced3"/>
+</svg>
