@@ -1,8 +1,8 @@
 /* Базовые (глобальные) стили для всей страницы */
 
 :root {
-  --color-accent: #eb0a1e;      /* фирменный красный */
-  --color-accent-dark: #b80817;
+  --color-accent: #4b5563;      /* стильный графитово-серый */
+  --color-accent-dark: #2b333c; /* тёмный серый для наведения */
   --color-text: #1f2328;
   --color-muted: #5b6672;
   --color-bg: #f3f5f8;

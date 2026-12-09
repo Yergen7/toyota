@@ -24,6 +24,7 @@ src/
     CarCard.tsx         одна карточка
     About.tsx           блок «О салоне»
     Footer.tsx          подвал сайта
+    Filter.tsx          фильтр по кузову и сортировка по цене
   App.tsx               сборка страницы
 public/cars/*.svg       изображения автомобилей
 worker/index.ts         Cloudflare Worker (отдаёт статику)

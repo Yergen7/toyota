@@ -8,20 +8,95 @@
 }
 
 /* ---------- Header ---------- */
+/* Шапка: белый фон, чёрный текст */
 .header {
-  background: var(--color-accent);
-  color: #fff;
-  padding: 20px 0;
+  background: #fff;
+  color: #000;
+  padding: 14px 0;
+  border-bottom: 1px solid #e3e7ec;
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header__logo-img {
+  height: 40px;
+  width: auto;
 }
 
 .header__logo {
   margin: 0;
-  font-size: 1.6rem;
+  font-size: 1.4rem;
 }
 
 .header__tagline {
-  margin: 4px 0 0;
-  opacity: 0.9;
+  margin: 6px 0 0;
+  color: #000;
+  font-style: italic;
+}
+
+/* ---------- Фильтр ---------- */
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 0 0;
+}
+
+.filter__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter__button {
+  padding: 8px 16px;
+  border: 1px solid #c3cad2;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filter__button:hover {
+  border-color: var(--color-accent);
+}
+
+.filter__button--active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+
+.filter__button:focus-visible,
+.filter__sort select:focus-visible {
+  outline: 3px solid #1f6feb;
+  outline-offset: 2px;
+}
+
+.filter__sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-muted);
+}
+
+.filter__sort select {
+  padding: 8px 12px;
+  border: 1px solid #c3cad2;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+.empty {
+  color: var(--color-muted);
 }
 
 /* ---------- Общие секции ---------- */
@@ -81,7 +156,7 @@
   margin: 0 0 8px;
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
 }
 
 .car-card__color {
@@ -149,12 +224,26 @@
 @media (min-width: 768px) {
   .header__inner {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
   }
 
+  .header__tagline {
+    margin: 0;
+  }
+
+  .header__logo-img {
+    height: 48px;
+  }
+
   .header__logo {
-    font-size: 2rem;
+    font-size: 1.8rem;
+  }
+
+  .filter {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .section__title {

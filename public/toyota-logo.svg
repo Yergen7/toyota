@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 135" role="img" aria-label="Toyota">
+  <!-- Упрощённый рисунок эмблемы: три овала. Можно заменить на официальный файл. -->
+  <g fill="none" stroke="#1f2328" stroke-width="9">
+    <ellipse cx="100" cy="67.5" rx="94" ry="62"/>
+    <ellipse cx="100" cy="70" rx="32" ry="52"/>
+    <ellipse cx="100" cy="46" rx="64" ry="30"/>
+  </g>
+</svg>
